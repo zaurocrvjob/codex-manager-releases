@@ -1,23 +1,38 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.9.5",
+  "latest": "0.9.6",
   "repository": "zaurocrvjob/codex-manager-releases",
   "channels": {
     "stable": {
-      "latest": "0.9.5",
-      "ref": "v0.9.5",
-      "commit": "b6fad8c1f5f45a5e015213c58a67f00ea43f14e7",
+      "latest": "0.9.6",
+      "ref": "v0.9.6",
+      "commit": "d9a0ad59cd6de2d80d5eaf5ceaffda7d0cb4df87",
       "track_commit": false
     },
     "candidate": {
-      "latest": "0.9.5",
-      "ref": "v0.9.5",
-      "commit": "b6fad8c1f5f45a5e015213c58a67f00ea43f14e7",
+      "latest": "0.9.6",
+      "ref": "v0.9.6",
+      "commit": "d9a0ad59cd6de2d80d5eaf5ceaffda7d0cb4df87",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.9.6",
+      "date": "2026-12-28",
+      "title": "Повторный вход и обновлённый «Обзор»",
+      "summary": "Теперь сохранённый аккаунт OpenAI можно переподключить из «Источников», сохранив текущую сессию Codex и выбор для следующего запуска.",
+      "highlights": [
+        "«Обзор» показывает рабочий аккаунт, текущие задачи и следующий запуск. Если требуется вход, можно сразу перейти к проблемному аккаунту.",
+        "Вход проходит через Codex в браузере. Manager проверяет пользователя и рабочее пространство. Если выбран другой аккаунт, замена отменяется.",
+        "Фоновая проверка лимитов сохраняет обновлённую сессию в изолированной копии между опросами.",
+        "Имя и фото берутся из доступных данных профиля Codex. Если фото нет, отображаются инициалы или системный значок."
+      ],
+      "asset_url": "https://github.com/zaurocrvjob/codex-manager-releases/releases/download/v0.9.6/Codex-Manager-0.9.6-macOS.dmg",
+      "sha256": "426ebcbde04136723d37de02a2cd1b87072ab64ca4c4e701520fa9e61bc2c21b",
+      "commit": "d9a0ad59cd6de2d80d5eaf5ceaffda7d0cb4df87"
+    },
     {
       "version": "0.9.5",
       "date": "2026-12-28",
