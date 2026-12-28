@@ -1,23 +1,38 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.9.4",
+  "latest": "0.9.5",
   "repository": "zaurocrvjob/codex-manager-releases",
   "channels": {
     "stable": {
-      "latest": "0.9.4",
-      "ref": "v0.9.4",
-      "commit": "0269714cd39b3709184fb16cc539d42d5ff599a8",
+      "latest": "0.9.5",
+      "ref": "v0.9.5",
+      "commit": "b6fad8c1f5f45a5e015213c58a67f00ea43f14e7",
       "track_commit": false
     },
     "candidate": {
-      "latest": "0.9.4",
-      "ref": "v0.9.4",
-      "commit": "0269714cd39b3709184fb16cc539d42d5ff599a8",
+      "latest": "0.9.5",
+      "ref": "v0.9.5",
+      "commit": "b6fad8c1f5f45a5e015213c58a67f00ea43f14e7",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.9.5",
+      "date": "2026-12-28",
+      "title": "Прозрачные иконки и подтверждение установки",
+      "summary": "Убрали чёрный квадрат вокруг значка Codex Manager в Dock, панели и окнах приложения.",
+      "highlights": [
+        "У всех четырёх вариантов иконки прозрачные поля и сглаженные края. Логотип и тёмная карточка сохранены.",
+        "В окнах обновления, приветствия и «О программе» используется та же иконка, что в Dock.",
+        "После перезапуска Manager сверяет состояние очереди с результатом установщика.",
+        "Проверка лимитов изолирована от записи в хранилище аккаунтов."
+      ],
+      "asset_url": "https://github.com/zaurocrvjob/codex-manager-releases/releases/download/v0.9.5/Codex-Manager-0.9.5-macOS.dmg",
+      "sha256": "f4118b67f7af034466ca7bcbac3376255aff25ded707cebd54df427b76479b93",
+      "commit": "b6fad8c1f5f45a5e015213c58a67f00ea43f14e7"
+    },
     {
       "version": "0.9.4",
       "date": "2026-12-28",
