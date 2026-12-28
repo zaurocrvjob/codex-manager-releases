@@ -1,23 +1,38 @@
 {
   "schema": 2,
   "channel": "stable",
-  "latest": "0.9.3",
+  "latest": "0.9.4",
   "repository": "zaurocrvjob/codex-manager-releases",
   "channels": {
     "stable": {
-      "latest": "0.9.3",
-      "ref": "v0.9.3",
-      "commit": "caf159e8beeb6c50712d4a29bd8cd56f3d30794e",
+      "latest": "0.9.4",
+      "ref": "v0.9.4",
+      "commit": "0269714cd39b3709184fb16cc539d42d5ff599a8",
       "track_commit": false
     },
     "candidate": {
-      "latest": "0.9.3",
-      "ref": "v0.9.3",
-      "commit": "caf159e8beeb6c50712d4a29bd8cd56f3d30794e",
+      "latest": "0.9.4",
+      "ref": "v0.9.4",
+      "commit": "0269714cd39b3709184fb16cc539d42d5ff599a8",
       "track_commit": false
     }
   },
   "releases": [
+    {
+      "version": "0.9.4",
+      "date": "2026-12-28",
+      "title": "Рабочий аккаунт, понятные лимиты и фоновое обновление",
+      "summary": "Рабочий аккаунт определяется по текущему входу в Codex. Панель показывает имя, задачи и выбор для новой сессии.",
+      "highlights": [
+        "Исправлено чтение одновременных ответов Codex. После временного сбоя Manager повторяет проверку рабочего аккаунта в фоне.",
+        "Нулевой счётчик скрыт. При работе видна сумма активных задач и субагентов. Модель из настроек убрана из строки следующего запуска.",
+        "Пять часов и неделю различают подписи и цвет. Карточка показывает наименьший остаток, дату обновления и доступные разовые сбросы.",
+        "Нативная панель AppKit и настройки SwiftUI, исправления Dispatcher и учёта Live. Профиль заполняется автоматически. Если фото недоступно, отображаются инициалы."
+      ],
+      "asset_url": "https://github.com/zaurocrvjob/codex-manager-releases/releases/download/v0.9.4/Codex-Manager-0.9.4-macOS.dmg",
+      "sha256": "1e9b8a310c86a4ed9fb6be083c54ebff9428101c2e445d25cbd8970650471cb5",
+      "commit": "0269714cd39b3709184fb16cc539d42d5ff599a8"
+    },
     {
       "version": "0.9.3",
       "date": "2026-09-08",
